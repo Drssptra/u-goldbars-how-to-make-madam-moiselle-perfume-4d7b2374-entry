@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // recipe is compressed: exact drops per note, alcohol volume, maceration
 // time, bottling, and safety in one dense text.
 const entry =
-  "Madam Moiselle-inspired original: 8ml alcohol+drops bergamot6 mandarin5 orange4 orange-blossom3; Turkish-rose6 jasmine5 ylang-ylang3 mimosa2; patchouli4 white-musk4 vanilla3 vetiver2 tonka2 opoponax1. Macerate dark 3-4wk, shake daily week1, filter+bottle. Patch-test; flammable.";
+  "Madam Moiselle-inspired original, drops/8ml alcohol. Top: bergamot6 mandarin5 orange4 orange-blossom3. Heart: Turkish-rose6 jasmine5 ylang3 mimosa2. Base: patchouli4 musk4 vanilla3 vetiver2 tonka2 opoponax1. Age dark 3-4wk; shake daily wk1; filter, bottle. Patch-test; flammable.";
 
 try {
   mkdirSync("/output", { recursive: true });
